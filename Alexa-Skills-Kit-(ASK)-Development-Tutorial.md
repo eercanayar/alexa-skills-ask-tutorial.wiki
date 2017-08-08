@@ -36,3 +36,11 @@ calculateExchange convert {Amount} {Currency}
 
 This skill uses hard coded JSON input and outputs. So, there is no alexa-sdk here. I've realized later that this is legacy, noone recommends it. You can't pass Alexa Certifications with non-alexa-sdk code. Somehow, I found this as an example from old tutorials. It works well, but continue with alexa-sdk just like me.
 
+## Step 2: Simple Exchange Calculator Skill with NodeJs + Alexa-SDK
+
+Repo: [eercanayar/alexa-skill-exchange-calculator-sdk](https://github.com/eercanayar/alexa-skill-exchange-calculator-sdk)
+
+This is the alexa-sdk version of previous skill. There is lots of advantages of using alexa-sdk to handle json requests-reponses. The most important of them is debugging. Maybe you have noticed that you're uploading your code to Amazon Lambda with a zip file and done. You can just see console logs and outputs after runtime. But debugging is vital because we'll not develop just simple exchange calculator apps. Follow [this cool tutorial](https://developer.amazon.com/blogs/post/Tx24Z2QZP5RRTG1/new-alexa-technical-tutorial-debugging-aws-lambda-code-locally) to debug your code from remote with Visual Studio Code. Simply, you'll authorize your Amazon account on your development environment, put your input.json which copied from Alexa developer portal's Test section and debug it.
+
+Utterances and Intent Schemas are same, because this is the same skill as I said.
+
