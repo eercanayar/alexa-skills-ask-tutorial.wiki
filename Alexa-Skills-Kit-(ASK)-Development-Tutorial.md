@@ -44,3 +44,22 @@ This is the alexa-sdk version of previous skill. There is lots of advantages of 
 
 Utterances and Intent Schemas are same, because this is the same skill as I said.
 
+## Step 3: Exchange Calculator Skill with NodeJs + Alexa-SDK + Account Linking with Twitter
+
+Repo: [eercanayar/alexa-skill-linked-account-twitter-nodejs](https://github.com/eercanayar/alexa-skill-linked-account-twitter-nodejs)
+
+We're going one step further: sharing the exchange calculation result as a tweet. I've selected Twitter because it'll be an oauth implementation. Thus, I can re-use this with little modification later, if I need. Please don't ask that why are we tweeting exchange calculations, we're just improving our alexa skills here.
+
+You can read more about how to link accounts with alexa but here is the hint; linking between twitter and alexa without using any middleware is **not possible.** If you're trying to link alexa with your own service/web site, it'll be also fail. The point is differentiation of implementing oauth. This is really huge topic and if you go deep to research about it, you can be lost on the web. As a summary, -almost- every oauth provider wants different parameters and variables during authentication flow. So you need to develop a middleware to do mediatorship between alexa and twitter's oauth services. The solution is adapting twitter & alexa API's by developing a middleware which integrates alexa skill user with twitter api. it moves requests access tokens, passes amazon's required parameters.
+
+Here is my middleware to solve this, nodejs + express, heroku-ready.
+
+Repo: [eercanayar/alexa-skill-linked-account-twitter-middleware](https://github.com/eercanayar/alexa-skill-linked-account-twitter-middleware)
+
+As account linking configuration, you need to set Authorization URL as https://YOURAPPNAME.herokuapp.com/oauth/request_token and do not forget to define env variables on heroku dashboard.
+
+* holds amazon's required parameters on session,
+* performs standard oauth requests to obtain key & secret
+* no database. returns token and secret in "TOKEN,SECRET" format to amazon alexa.
+
+Note to myself: I've developed this on heroku to save time. But I'll do the same with Amazon Lambda + API Gateways. It's better if all of the solution lives on same environment; Amazon.
