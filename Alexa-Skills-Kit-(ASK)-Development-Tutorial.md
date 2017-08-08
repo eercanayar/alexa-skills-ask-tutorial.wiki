@@ -19,8 +19,8 @@ First, have a look at how Alexa custom skills work. If we summarize the flow;
 You've heard some new concepts. Have a look at this quick tutorial from Amazon and get your hands dirty to be familiar with these concepts; [Start building for voice with Alexa](https://developer.amazon.com/alexa-skills-kit/alexa-skill-quick-start-tutorial)
 
 ***
-
 You'll see intentSchema.json and Utterances.txt files in every alexa skill repo I've shared. These contain Intent Schama and Example Utterances data which you need to define in Alexa development portal. You can understand what the skill does exactly by just reading these two files.
+***
 
 ## Step 1: Simple Exchange Calculator Skill with Nodejs
 
@@ -29,7 +29,9 @@ Repo: [eercanayar/alexa-skill-exchange-calculator](https://github.com/eercanayar
 This was my first Alexa Skill. Just think like a Hello World thing. I aimed to see what happens when you connect a HTTP endpoint and retrieve data from there in the Alexa skill. Shortly, it calculates EUR/USD to TRY exchange of your input to Alexa. 
 
 `calculateExchange exchange {Amount} {Currency}
+
 calculateExchange calculate {Amount} {Currency}
+
 calculateExchange convert {Amount} {Currency}`
 
 This skill uses hard coded JSON input and outputs. So, there is no alexa-sdk here. I've realized later that this is legacy, noone recommends it. You can't pass Alexa Certifications with non-alexa-sdk code. Somehow, I found this as an example from somewhere, probably from old tutorials. It works well, but continue with alexa-sdk just like me.
