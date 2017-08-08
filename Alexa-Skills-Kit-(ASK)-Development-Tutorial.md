@@ -56,10 +56,17 @@ Here is my middleware to solve this, nodejs + express, heroku-ready.
 
 Repo: [eercanayar/alexa-skill-linked-account-twitter-middleware](https://github.com/eercanayar/alexa-skill-linked-account-twitter-middleware)
 
-As account linking configuration, you need to set Authorization URL as https://YOURAPPNAME.herokuapp.com/oauth/request_token and do not forget to define env variables on heroku dashboard.
+On Alexa developer console, you need to set Authorization URL as https://YOURAPPNAME.herokuapp.com/oauth/request_token as account linking configuration and do not forget to define env variables on heroku dashboard.
 
 * holds amazon's required parameters on session,
 * performs standard oauth requests to obtain key & secret
 * no database. returns token and secret in "TOKEN,SECRET" format to amazon alexa.
 
 Note to myself: I've developed this on heroku to save time. But I'll do the same with Amazon Lambda + API Gateways. It's better if all of the solution lives on same environment; Amazon.
+
+## Step 3-EX: Exchange Calculator Skill with C# .NET Core + Alexa-SDK + Account Linking with Twitter
+
+Repo: [eercanayar/alexa-skill-linked-account-twitter-dotnet-core](https://github.com/eercanayar/alexa-skill-linked-account-twitter-dotnet-core)
+
+I've developed the same skill with C# .NET Core 1.0 to see how things going with .NET Alexa-SDK. Also it's good to see deploying C# code directly from Visual Studio to Amazon Lambda without uploading zip file from Lambda console. Microsoft is going well. By the way, I used _alexa-csharp-lambda-sample_ repo as cheat sheet.
+
