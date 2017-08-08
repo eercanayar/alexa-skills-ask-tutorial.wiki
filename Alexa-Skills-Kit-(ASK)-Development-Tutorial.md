@@ -28,9 +28,11 @@ Repo: [eercanayar/alexa-skill-exchange-calculator](https://github.com/eercanayar
 
 This was my first Alexa Skill. Just think like a Hello World thing. I aimed to see what happens when you connect a HTTP endpoint and retrieve data from there in the Alexa skill. Shortly, it calculates EUR/USD to TRY exchange of your input to Alexa. 
 
-`calculateExchange exchange {Amount} {Currency}
+`
+calculateExchange exchange {Amount} {Currency}
 calculateExchange calculate {Amount} {Currency}
-calculateExchange convert {Amount} {Currency}`
+calculateExchange convert {Amount} {Currency}
+`
 
 This skill uses hard coded JSON input and outputs. So, there is no alexa-sdk here. I've realized later that this is legacy, noone recommends it. You can't pass Alexa Certifications with non-alexa-sdk code. Somehow, I found this as an example from somewhere, probably from old tutorials. It works well, but continue with alexa-sdk just like me.
 
