@@ -70,3 +70,14 @@ Repo: [eercanayar/alexa-skill-linked-account-twitter-dotnet-core](https://github
 
 I've developed the same skill with C# .NET Core 1.0 to see how things going with .NET Alexa-SDK. Also it's good to see deploying C# code directly from Visual Studio to Amazon Lambda without uploading zip file from Lambda console. Microsoft is going well. By the way, I used _alexa-csharp-lambda-sample_ repo as cheat sheet.
 
+## Step 4: More IoTing; Alexa Skill - Thingworx Integration
+
+Repo: [eercanayar/alexa-skill-thingworx-basic](https://github.com/eercanayar/alexa-skill-thingworx-basic)
+
+Assume that you have an IoT ecosystem already (We have.) and you want to get data via Amazon Alexa. This is an sample alexa skill which can reply your questions using thingworx services like asking temperature, humidity. Getting data from thingworx is simply a couple of HTTPS requests but getting thingworx parameters from user and defining a new dialog flow make this skill different from others.
+
+I've used a simple nodejs + express + bootstrap middleware which can work on heroku to link user's thingworx parameters. 
+
+Repo: [eercanayar/alexa-skill-thingworx-basic-middleware](https://github.com/eercanayar/alexa-skill-thingworx-basic-middleware)
+
+If you're following the tutorial steps from zero, you know how things going for account linking. 
