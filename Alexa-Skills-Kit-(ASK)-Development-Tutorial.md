@@ -34,5 +34,5 @@ calculateExchange calculate {Amount} {Currency}
 calculateExchange convert {Amount} {Currency} 
 ```
 
-This skill uses hard coded JSON input and outputs. So, there is no alexa-sdk here. I've realized later that this is legacy, noone recommends it. You can't pass Alexa Certifications with non-alexa-sdk code. Somehow, I found this as an example from somewhere, probably from old tutorials. It works well, but continue with alexa-sdk just like me.
+This skill uses hard coded JSON input and outputs. So, there is no alexa-sdk here. I've realized later that this is legacy, noone recommends it. You can't pass Alexa Certifications with non-alexa-sdk code. Somehow, I found this as an example from old tutorials. It works well, but continue with alexa-sdk just like me.
 
