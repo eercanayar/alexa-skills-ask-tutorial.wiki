@@ -93,6 +93,8 @@ I've used a simple nodejs + express + bootstrap middleware which can work on her
 
 Repo: [eercanayar/alexa-skill-thingworx-basic-middleware](https://github.com/eercanayar/alexa-skill-thingworx-basic-middleware)
 
-If you're following the tutorial steps from zero, you know how things going for account linking. 
+If you're following this tutorial's steps from zero, you know how things going for account linking. 
+
+***
 
 _eercan @Accenture Istanbul_
