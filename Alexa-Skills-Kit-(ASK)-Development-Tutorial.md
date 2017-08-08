@@ -50,6 +50,14 @@ Repo: [eercanayar/alexa-skill-linked-account-twitter-nodejs](https://github.com/
 
 We're going one step further: sharing the exchange calculation result as a tweet. I've selected Twitter because it'll be an oauth implementation. Thus, I can re-use this with little modification later, if I need. Please don't ask that why are we tweeting exchange calculations, we're just improving our alexa skills here.
 
+```
+calculateExchange exchange {Amount} {Currency}
+calculateExchange calculate {Amount} {Currency}
+calculateExchange convert {Amount} {Currency}
+tweetResult tweet it
+tweetResult tweet
+```
+
 You can read more about how to link accounts with alexa but here is the hint; linking between twitter and alexa without using any middleware is **not possible.** If you're trying to link alexa with your own service/web site, it'll be also fail. The point is differentiation of implementing oauth. This is really huge topic and if you go deep to research about it, you can be lost on the web. As a summary, -almost- every oauth provider wants different parameters and variables during authentication flow. So you need to develop a middleware to do mediatorship between alexa and twitter's oauth services. The solution is adapting twitter & alexa API's by developing a middleware which integrates alexa skill user with twitter api. it moves requests access tokens, passes amazon's required parameters.
 
 Here is my middleware to solve this, nodejs + express, heroku-ready.
@@ -75,6 +83,11 @@ I've developed the same skill with C# .NET Core 1.0 to see how things going with
 Repo: [eercanayar/alexa-skill-thingworx-basic](https://github.com/eercanayar/alexa-skill-thingworx-basic)
 
 Assume that you have an IoT ecosystem already (We have.) and you want to get data via Amazon Alexa. This is an sample alexa skill which can reply your questions using thingworx services like asking temperature, humidity. Getting data from thingworx is simply a couple of HTTPS requests but getting thingworx parameters from user and defining a new dialog flow make this skill different from others.
+
+```
+getParameter how is the {parameter}
+getParameter tell the {parameter}
+```
 
 I've used a simple nodejs + express + bootstrap middleware which can work on heroku to link user's thingworx parameters. 
 
