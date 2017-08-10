@@ -97,7 +97,7 @@ If you're following this tutorial's steps from zero, you know how things going f
 
 ## Step 5-Final: Complete Integration with Alexa, Thingworx and Twitter
 
-Repo: [eercanayar/alexa-skill-thingworx-interaction](https://github.com/eercanayar/alexa-skill-thingworx-interaction)
+Repo: [eercanayar/alexa-skill-thingworx-integration](https://github.com/eercanayar/alexa-skill-thingworx-integration)
 
 This repo contains my last combined work about alexa skills, account linking and integration with IoT ecosystems.
 
