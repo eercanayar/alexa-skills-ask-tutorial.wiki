@@ -111,7 +111,7 @@ The skill provides a case study to perform this features;
 * Turn on/off lights, start/stop music, enable/disable security from Alexa
 * Taking photo from security cam and sharing it on Twitter when asked from Alexa
 
-´´´
+```
 getParameter how is the {parameter}
 getParameter tell the {parameter}
 serviceMusic {musicAction} music
@@ -128,7 +128,7 @@ tweetParameter share the {parameter} on twitter
 tweetPhoto tweet security cam
 tweetPhoto tweet cam
 tweetPhoto take cam photo
-´´´
+```
 
 Have a look that what the repo contains:
 
